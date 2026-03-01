@@ -1,0 +1,16 @@
+/* Global basic styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef2f5;
+  color: #333;
+}
+
+h1, h2 {
+  margin: 0 0 0.5rem 0;
+}
+
+button {
+  font-size: 1rem;
+}
